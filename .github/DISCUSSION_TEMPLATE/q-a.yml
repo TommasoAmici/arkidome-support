@@ -1,0 +1,24 @@
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask anything about using Clap Studio. Other musicians and the developer answer when they can: support here is
+        best effort, with no promised reply time. **This is public**: never post a licence key or personal data.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Clap Studio and macOS version
+      placeholder: Clap Studio 1.4.0 (212), macOS 15.1
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (optional)
+      description: If something looks wrong, choose Help > Copy Diagnostics and paste it here. It holds no file paths or sample names.
+      render: text

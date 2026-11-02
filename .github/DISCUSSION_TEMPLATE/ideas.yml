@@ -1,0 +1,17 @@
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One idea per post, please. Describe what you want to do in your music, not only the button you imagine:
+        that helps find the best way to build it. Ideas are read, but not every one can be built.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do?
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?

@@ -1,0 +1,12 @@
+blank_issues_enabled: false
+contact_links:
+  # TODO: replace TommasoAmici/clap-studio-releases with the public repository and example.invalid with the website.
+  - name: Ask a question
+    url: https://github.com/TommasoAmici/clap-studio-releases/discussions/new?category=q-a
+    about: Help from other musicians and from the developer, in Discussions.
+  - name: Licence, billing or anything private
+    url: https://example.invalid/support
+    about: Email support instead of posting here; GitHub is public.
+  - name: A security problem
+    url: https://github.com/TommasoAmici/clap-studio-releases/security/policy
+    about: Report it privately; never in a public issue.
