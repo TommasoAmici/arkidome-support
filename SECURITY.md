@@ -2,7 +2,7 @@
 
 ## Reporting a problem
 
-Email **security@example.invalid** *(placeholder until it is published)*. Please do not open a public issue or
+Email **security@arkidome.com**. Please do not open a public issue or
 discussion for anything that could put other musicians at risk.
 
 Say which version you used (*Help > Copy Diagnostics* gives it), what you found and how to make it happen. You
@@ -10,14 +10,14 @@ will get a reply within 3 working days saying whether it was reproduced and what
 90 days, or until a fix has shipped if that is sooner, before you publish details. Credit is given in the release
 notes unless you would rather stay anonymous.
 
-In scope: the Clap Studio app and its updater, the helpers it ships (the VST3 plug-in host), the crash report
-endpoint and the licence service. Out of scope: third-party VST3 plug-ins, GitHub itself, and problems that need
+In scope: the Arkidome app and its updater, the helpers it ships (the VST3 and CLAP plug-in host), the crash report
+endpoint and the license service. Out of scope: third-party VST3 and CLAP plug-ins, GitHub itself, and problems that need
 someone already in control of the Mac.
 
 ## Supported versions
 
 Only the latest release receives fixes; a fix always ships as a new version. Every version is supported until the
-next one is released, and Clap Studio receives security fixes for at least **5 years after its first sale**
+next one is released, and Arkidome receives security fixes for at least **5 years after its first sale**
 (as the Cyber Resilience Act expects for software of this kind). The end of that period will be announced on the
 website and in the app at least a year ahead. *(Start date to fill in at the first sale.)*
 
@@ -38,7 +38,7 @@ The seller, a sole proprietor in the Netherlands, handles every report personall
 
 ## Cyber Resilience Act reporting (from 11 September 2026)
 
-An **actively exploited vulnerability** in Clap Studio, or a **severe incident** affecting its security (for
+An **actively exploited vulnerability** in Arkidome, or a **severe incident** affecting its security (for
 example a compromised update server or signing key), must be reported through ENISA's
 [Single Reporting Platform](https://www.enisa.europa.eu/topics/product-security/vulnerability-services/eu-incident-response-and-cyber-crisis-management/single-reporting-platform-srp).
 It goes to the CSIRT designated as coordinator in the Netherlands (where the seller is established) and to ENISA.
