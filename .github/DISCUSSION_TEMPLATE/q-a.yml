@@ -3,8 +3,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Ask anything about using Clap Studio. Other musicians and the developer answer when they can: support here is
-        best effort, with no promised reply time. **This is public**: never post a licence key or personal data.
+        Ask anything about using Arkidome. Other musicians and the developer answer when they can: support here is
+        best effort, with no promised reply time. **This is public**: never post a license key or personal data.
   - type: textarea
     id: question
     attributes:
@@ -14,8 +14,8 @@ body:
   - type: input
     id: app-version
     attributes:
-      label: Clap Studio and macOS version
-      placeholder: Clap Studio 1.4.0 (212), macOS 15.1
+      label: Arkidome and macOS version
+      placeholder: Arkidome 1.4.0, macOS 15.1
   - type: textarea
     id: diagnostics
     attributes:
