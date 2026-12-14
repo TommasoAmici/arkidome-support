@@ -1,21 +1,21 @@
 name: Report a problem
-description: Something in Clap Studio does not work as it should.
+description: Something in Arkidome does not work as it should.
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for taking the time. **Everything here is public.** Never post a licence key, an order number, an
-        email address or anything personal. For licence, billing or anything private, email
-        support@example.invalid instead; for a security problem, see the security policy.
+        Thank you for taking the time. **Everything here is public.** Never post a license key, an order number, an
+        email address or anything personal. For license, billing or anything private, email
+        support@arkidome.com instead; for a security problem, see the security policy.
 
         *Help > Report a Problem…* in the app fills in the first three fields for you.
   - type: input
     id: app-version
     attributes:
-      label: Clap Studio version
-      description: Clap Studio > About Clap Studio.
-      placeholder: 1.4.0 (212)
+      label: Arkidome version
+      description: Arkidome > About Arkidome.
+      placeholder: 1.4.0
     validations:
       required: true
   - type: input
@@ -62,7 +62,7 @@ body:
     attributes:
       label: Before you post
       options:
-        - label: I have not included a licence key, an order number or other personal data.
+        - label: I have not included a license key, an order number or other personal data.
           required: true
         - label: This is one problem (open another issue for a second one).
           required: true
